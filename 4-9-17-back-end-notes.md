@@ -5,8 +5,11 @@ Back End To-Do's:
 2) request handling
 
 -refer to builders from line 55-160 in https://github.com/GrahamGoudeau/tsIgetback/blob/master/server/index.ts#L55
+     
      -make relevant builders in server/index.ts
+     
      -make second parameter initially an anonymous function that simply consoles.log in order to test
+     
      -test by going to specified routes
 
 -make new branch, maybe call it RequestHandling
